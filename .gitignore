@@ -1,3 +1,11 @@
-build-*/
-shaders/*.spv
+build/
+.vs/
+*.spv
+*.exe
+*.pdb
+*.obj
+*.ilk
+*.user
+build-debug/
 imgui.ini
+cmake
